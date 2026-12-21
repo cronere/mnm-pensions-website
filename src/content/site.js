@@ -89,8 +89,8 @@ export const PLAN_TYPES = [
     icon: 'building',
     name: 'Other governmental plans',
     status: 'Ask us',
-    // CONFIRM: which other non-ERISA plan types MNM will take on
-    body: 'Governmental 457(b) and non-ERISA 403(b) arrangements can sit alongside a 401(a). If you run one and want one firm to keep the records, ask us whether it is a fit.',
+    // CONFIRM: which other governmental plan types MNM will take on
+    body: 'Governmental 457(b) and 403(b) arrangements can sit alongside a 401(a). If you run one and want one firm to keep the records, ask us whether it is a fit.',
   },
 ]
 

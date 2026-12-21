@@ -8,7 +8,7 @@ import { SITE, TEAM } from '@/content/site'
 export const metadata = {
   title: 'About Merkley, Newman & McLaws: 30+ Years Administering Qualified Plans',
   description:
-    'Merkley, Newman & McLaws, Inc. (MNM Pensions) has administered qualified retirement plans for more than 30 years and now focuses on non-ERISA governmental 401(a) money purchase plans.',
+    'Merkley, Newman & McLaws, Inc. (MNM Pensions) has administered qualified retirement plans for more than 30 years and now focuses on governmental 401(a) money purchase plans.',
   alternates: { canonical: '/about' },
 }
 
@@ -32,7 +32,7 @@ export default function About() {
                 and the day-to-day work of getting participant records right.
               </p>
               <p>
-                We now concentrate that experience on one kind of plan: non-ERISA governmental
+                We now concentrate that experience on one kind of plan: governmental 401(a)
                 money purchase plans used by colleges and school districts. It is a narrow
                 field with its own rules and its own calendar, and focus is how we serve it
                 well.

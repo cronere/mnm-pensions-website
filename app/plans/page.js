@@ -5,7 +5,7 @@ import SectionHead from '@/components/site/SectionHead'
 import { SITE, PLAN_TYPES, NOT_SERVED } from '@/content/site'
 
 export const metadata = {
-  title: 'Plan Types We Serve: Non-ERISA 401(a) Money Purchase Plans',
+  title: 'Plan Types We Serve: Governmental 401(a) Money Purchase Plans',
   description:
     'We specialize in governmental 401(a) money purchase plans for colleges and school districts. See what we serve, and where traditional 401(k) and defined benefit plans go.',
   alternates: { canonical: '/plans' },
@@ -16,7 +16,7 @@ export default function Plans() {
     <>
       <PageHero
         title="Governmental plans, and only governmental plans."
-        lede="We specialize in non-ERISA retirement plans for public colleges and school districts."
+        lede="We specialize in governmental 401(a) money purchase plans, also known as FICA alternative plans, for public colleges and school districts."
       />
 
       <section className="sec">
@@ -47,8 +47,9 @@ export default function Plans() {
               <p>
                 Used as an alternative to Social Security, the plan must allocate at least 7.5
                 percent of pay to each employee, and part-time, seasonal and temporary
-                employees must be fully vested. Because the employer is a government, the plan
-                is exempt from ERISA.
+                employees must be fully vested. Because the employer is a government, this is a governmental
+                plan under the Internal Revenue Code, and its rules come from the tax code and
+                state law.
               </p>
               <p className="cite">
                 Source:{' '}
