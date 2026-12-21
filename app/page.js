@@ -24,7 +24,7 @@ export default function Home() {
     faxNumber: '+1-480-813-7791',
     areaServed: 'US',
     description:
-      'Third-party administration and daily recordkeeping for non-ERISA governmental 401(a) money purchase plans at colleges and school districts.',
+      'Third-party administration and daily recordkeeping for governmental 401(a) money purchase plans (FICA alternative plans) at colleges and school districts.',
     address: {
       '@type': 'PostalAddress',
       postOfficeBoxNumber: 'PO Box 872',
@@ -48,7 +48,7 @@ export default function Home() {
           <h1>Retirement plan administration for colleges and school districts, from first contribution to final distribution.</h1>
           <p className="lede">
             MNM Pensions administers your plan and keeps its daily records, so one firm answers for both.
-            We specialize in governmental money purchase plans that fall outside ERISA.
+            We specialize in governmental 401(a) money purchase plans, also known as FICA alternative plans.
           </p>
           <div className="hero-cta">
             <Link href="/contact" className="btn">Talk to us about your plan</Link>
@@ -114,8 +114,8 @@ export default function Home() {
                 Public employers whose employees are not covered by Social Security must give
                 them a qualifying retirement plan instead. Many colleges and school districts
                 meet that rule for part-time, seasonal and temporary staff with a 401(a) money
-                purchase plan. These plans are governmental, so they fall outside ERISA, and
-                they need an administrator who works with them every day.
+                purchase plan. These plans are governmental 401(a) plans, often called FICA
+                alternative plans, and they need an administrator who works with them every day.
               </p>
               <p>
                 That is the only kind of plan we do. We are not a general-purpose retirement

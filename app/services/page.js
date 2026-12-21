@@ -8,7 +8,7 @@ import { SERVICES } from '@/content/site'
 export const metadata = {
   title: '401(a) Plan Administration and Recordkeeping Services',
   description:
-    'Contribution processing, daily recordkeeping, terminations, distributions and annual reporting for non-ERISA governmental 401(a) money purchase plans.',
+    'Contribution processing, daily recordkeeping, terminations, distributions and annual reporting for governmental 401(a) money purchase plans.',
   alternates: { canonical: '/services' },
 }
 

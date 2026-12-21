@@ -11,7 +11,7 @@ export default function Footer() {
           <div>
             <Mark white />
             <p>
-              Administration and daily recordkeeping for non-ERISA governmental
+              Administration and daily recordkeeping for governmental 401(a)
               money purchase plans at colleges and school districts.
             </p>
           </div>
