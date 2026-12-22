@@ -1,5 +1,5 @@
 import SectionHead from './SectionHead'
-import ClientLogo from './ClientLogo'
+import Icon from './Icon'
 import { CLIENTS } from '@/content/site'
 
 export default function ClientsSection({ tint = false, id = 'clients' }) {
@@ -11,11 +11,11 @@ export default function ClientsSection({ tint = false, id = 'clients' }) {
           title="Plans we administer"
           sub="Are you a participant? If your college is listed here, MNM Pensions keeps the records for your plan."
         />
-        <ul className="clients">
+        <ul className="roll">
           {CLIENTS.map((c) => (
-            <li className="client" key={c.name}>
-              <div className="lg-box"><ClientLogo src={c.logo} name={c.name} /></div>
-              <span className="nm">{c.name}</span>
+            <li key={c.name}>
+              <Icon name="cap" size={18} />
+              {c.name}
             </li>
           ))}
         </ul>
