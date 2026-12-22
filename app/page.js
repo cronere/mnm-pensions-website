@@ -5,7 +5,7 @@ import Photo from '@/components/site/Photo'
 import Icon from '@/components/site/Icon'
 import SectionHead from '@/components/site/SectionHead'
 import { Chevrons } from '@/components/site/Graphics'
-import { SITE, PROCESS, SERVICES, PRICING } from '@/content/site'
+import { SITE, PROCESS, SERVICES, PRICING, CLIENTS } from '@/content/site'
 
 export const metadata = {
   alternates: { canonical: '/' },
@@ -57,23 +57,29 @@ export default function Home() {
 
           <div className="proc-wrap">
             <h2>What we handle for your plan</h2>
-            <p>Every item below is done by our team, on one set of records.</p>
-            <ul className="proc">
-              {PROCESS.map((p) => (
+            <p>Every step below is done by our team, on one set of records.</p>
+            <ol className="flow">
+              {PROCESS.map((p, n) => (
                 <li key={p.title}>
-                  <span className="bubble"><Icon name={p.icon} size={26} /></span>
+                  <span className="dot">{n + 1}</span>
                   <span className="t">{p.title}</span>
-                  <span className="pill">{p.when}</span>
+                  <span className="when">{p.when}</span>
                 </li>
               ))}
-            </ul>
-            <span className="keep">
+            </ol>
+            <p className="keep">
               <Icon name="shield" size={20} />
               We do not manage investments. Your advisor and custodian stay exactly where they are.
-            </span>
+            </p>
           </div>
         </div>
       </section>
+
+      <div className="strip" role="list">
+        <div role="listitem"><b>30+</b><span>years administering qualified plans</span></div>
+        <div role="listitem"><b>{CLIENTS.length}</b><span>colleges we keep records for</span></div>
+        <div role="listitem"><b>Daily</b><span>reconciliation, every business day</span></div>
+      </div>
 
       <section className="sec" aria-labelledby="one-stop">
         <div className="wrap">
@@ -83,8 +89,7 @@ export default function Home() {
             sub="Most plans split the work: a TPA interprets the plan document and a separate recordkeeper holds the balances. Every handoff is a place for a number to go missing. We do both, so there is one team to call and one ledger to trust."
           />
           <div className="split">
-            <div className="pane">
-              <span className="bubble"><Icon name="users" /></span>
+            <div className="pane them">
               <h3>Administrator plus recordkeeper</h3>
               <ul>
                 {['Contribution files travel between vendors', 'Two sets of records to reconcile each period', 'A question about a balance can take two phone calls', 'Two contracts, two invoices, two renewals'].map((t) => (
@@ -93,7 +98,6 @@ export default function Home() {
               </ul>
             </div>
             <div className="pane us">
-              <span className="bubble"><Icon name="layers" /></span>
               <h3>One firm, one ledger</h3>
               <ul>
                 {['You send one contribution file to one team', 'The plan terms and the balances live in the same system', 'One person can answer both the plan question and the balance question', 'One agreement and one fee schedule'].map((t) => (
@@ -105,7 +109,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="sec tint" aria-labelledby="why">
+      <section className="sec tint slant" aria-labelledby="why">
         <div className="wrap">
           <SectionHead id="why" title="Built for the plans colleges and school districts actually run" />
           <div className="cols wide-left">
@@ -129,8 +133,7 @@ export default function Home() {
                 . Your plan document and counsel control how it applies to your employees.
               </p>
             </div>
-            <div className="aside">
-              <span className="bubble amber"><Icon name="scale" /></span>
+            <div className="aside callout">
               <h3>What the federal rule asks of the plan</h3>
               <p>
                 A defined contribution plan that stands in for Social Security must allocate at
@@ -148,15 +151,17 @@ export default function Home() {
       <section className="sec" aria-labelledby="services">
         <div className="wrap">
           <SectionHead id="services" title="What we do" sub="The administration side of your plan, plus the daily records underneath it." />
-          <div className="grid-3">
-            {SERVICES.map((s) => (
-              <div className="card" key={s.title}>
-                <span className="bubble"><Icon name={s.icon} size={26} /></span>
-                <h3>{s.title}</h3>
-                <p>{s.body}</p>
-              </div>
+          <ol className="rows">
+            {SERVICES.map((sv, n) => (
+              <li key={sv.title}>
+                <span className="num">{String(n + 1).padStart(2, '0')}</span>
+                <div>
+                  <h3>{sv.title}</h3>
+                  <p>{sv.body}</p>
+                </div>
+              </li>
             ))}
-          </div>
+          </ol>
           <p className="center" style={{ marginTop: '2.5rem' }}>
             <Link href="/services" className="btn ghost">All services in detail</Link>
           </p>
@@ -188,21 +193,18 @@ export default function Home() {
             title="Pricing you can read in one minute."
             sub="One bundled fee covers administration and recordkeeping. No setup surprises, no separate vendor to pay."
           />
-          <div className="stats">
-            <div className="stat">
-              <span className="bubble amber"><Icon name="chart" /></span>
+          <div className="figs">
+            <div>
               <div className="fig">{PRICING.bundledBps}</div>
               <div className="lbl">of plan assets, per year</div>
               <p>Administration and daily recordkeeping together.</p>
             </div>
-            <div className="stat">
-              <span className="bubble amber"><Icon name="shield" /></span>
+            <div>
               <div className="fig">{PRICING.cap}</div>
               <div className="lbl">maximum per participant, per year</div>
               <p>Larger balances stop growing the fee at this cap.</p>
             </div>
-            <div className="stat">
-              <span className="bubble amber"><Icon name="upload" /></span>
+            <div>
               <div className="fig">{PRICING.distribution}</div>
               <div className="lbl">per distribution</div>
               <p>Charged when a distribution is processed.</p>
@@ -214,7 +216,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="sec tight tint" aria-labelledby="not-us">
+      <section className="sec tight tint slant" aria-labelledby="not-us">
         <div className="wrap">
           <SectionHead
             id="not-us"
